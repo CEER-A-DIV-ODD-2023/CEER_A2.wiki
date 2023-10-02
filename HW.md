@@ -6,3 +6,5 @@
 |Sl.No.|Name|Branch|Place|Picture|
 |------|----|------|-----|-------|
 |1.|Sudeep Kase|CV|Belagavi|![photo_2023-10-01_13-22-04](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/145742943/45dc8856-1db5-4874-ba92-c0e0c32429c6)
+|2.|Pruthviraj Bakale|CH|Belagavi|![photo_2023-10-01_22-19-47](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/b9af3b17-677f-413f-94cc-f59226b57f07)
+
