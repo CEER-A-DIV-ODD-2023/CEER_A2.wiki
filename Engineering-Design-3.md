@@ -17,7 +17,27 @@
 |Score(+)|
 |Score(-)|
 |Total|
-
-
+# Task 3- Justification for the scores given 
+|Design no|Objective|Score allocated|Justification for the score|
+|---------|---------|------------------------|-------------------------------|
+|1|Safety|6|
+| |Ease of use|9|
+| |Efficiency|5|
+| |Adaptability|3|
+| |Cost|7|
+|2|Safety|
+| |Ease of use|
+| |Efficiency|
+| |Adaptability|
+| |Cost|
+|3|Safety|
+| |Ease of use|
+| |Efficiency|
+| |Cost|
+|4|Safety|
+| |Ease of use|
+| |Efficiency|
+| |Adaptability|
+| |Cost|
 
 
