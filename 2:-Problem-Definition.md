@@ -4,6 +4,15 @@ Users face a challenge in accessing and organizing drill bits efficiently in wor
 
 
 # Engineering Design 2
+## Activity 1-function from user and designer perspective 
+|Team A2 |Function from user perspective|Function from designer perspective|
+|--------|------------------------------|----------------------------------|
+|        |Automatic drill bit dispenser machine|specific buttons for dispensing specific drill bit|
+|        |                              |Indication for restock|
+|        |                              |Easily integrated without significant modification|
+|        |                              |organisation and accessibility of drill bits|
+## Activity 3-Funntion tree
+
 # Engineering Design 3
 
 # Task 1- Assign weightage to project 
