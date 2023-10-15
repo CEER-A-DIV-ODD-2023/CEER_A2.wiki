@@ -7,7 +7,7 @@ Users face a challenge in accessing and organizing drill bits efficiently in wor
 # Engineering Design 3
 
 # Task 1- Assign weightage to project 
-|objectives|weights|
+|Objectives|Weights|
 |----------|-------|
 |Safety|6|
 |Ease of use|9|
