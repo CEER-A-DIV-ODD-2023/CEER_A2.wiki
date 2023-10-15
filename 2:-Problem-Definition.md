@@ -4,37 +4,29 @@ Users face a challenge in accessing and organizing drill bits efficiently in wor
 
 
 # Engineering Design 2
-## Activity 1-function from user and designer perspective 
+## Activity 1-Function from user and designer perspective 
 |Team A2 |Function from user perspective|Function from designer perspective|
 |--------|------------------------------|----------------------------------|
-|        |Automatic drill bit dispenser machine|specific buttons for dispensing specific drill bit|
+|        |Automatic drill bit dispenser machine|Specific buttons for dispensing specific drill bit|
 |        |                              |Indication for restock|
 |        |                              |Easily integrated without significant modification|
-|        |                              |organisation and accessibility of drill bits|
+|        |                              |Organisation and Accessibility of drill bits|
 ## Activity 3-Funntion tree
 ![IMG_20231015_193649](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/00052525-285c-42bf-a48b-8aa1f5c76bee)
-## Activity 4-morphological chart 
-|Serial no|sub function|mean-1|mean-2|mean-3|mean-4|
+## Activity 4-Morphological chart 
+|Serial no|Sub function|mean-1|mean-2|mean-3|mean-4|
 |---------|------------|------|------|------|------|
-|1.       |buttons     |![IMG_20231015_212254](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/c98785d8-dbe3-4129-b51a-7998ec41c699)|![IMG_20231015_214530](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/a89ddbaa-3b19-4845-8e52-c21033cc5c68)|![IMG_20231015_215237](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/d292f127-3c7e-4c13-9592-807234e40181)|
-|2.        | bit storage|![IMG_20231015_215534](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/404c7d1e-bf63-4a8d-bb15-69e7cd942a4a)|![IMG_20231015_215636](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/8e88fdb1-f8b8-4183-b313-4b4bf4cfae23)|![IMG_20231015_222626](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/efa9a94f-83c4-4ea2-958e-08fd1dc97d31)|![IMG_20231015_215548](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/ea7e7b4b-7376-45e4-bd0c-a8ac7c206dc9)|
-|3.|bit dispensing mechanism|![IMG_20231015_220043](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/7dde3a7f-359a-4cf2-a1e6-65a5dd0f4ed3)|![IMG_20231015_220150](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/5f892d88-c5d7-4703-887d-414ccce35fda)|![IMG_20231015_205635](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/75a7b6b4-634a-4b21-992e-8d5c7802d5f8)|
-|4.|bit identification|![IMG_20231015_220942](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/a4a73a3f-8050-4a65-b574-f207ec8f8b42)|![IMG_20231015_220928](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/525488d7-46aa-4b0f-8032-53f572461c5f)|![IMG_20231015_222656](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/7855653b-3897-4d35-acc8-90cca5a85c7f)|![IMG_20231015_223449](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/1086f40f-0e05-41e1-8062-87adcb14e2b5)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+|1.|Buttons     |![IMG_20231015_212254](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/c98785d8-dbe3-4129-b51a-7998ec41c699)|![IMG_20231015_214530](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/a89ddbaa-3b19-4845-8e52-c21033cc5c68)|![IMG_20231015_215237](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/d292f127-3c7e-4c13-9592-807234e40181)|
+|2.| Bit storage|![IMG_20231015_215534](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/404c7d1e-bf63-4a8d-bb15-69e7cd942a4a)|![IMG_20231015_215636](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/8e88fdb1-f8b8-4183-b313-4b4bf4cfae23)|![IMG_20231015_222626](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/efa9a94f-83c4-4ea2-958e-08fd1dc97d31)|![IMG_20231015_215548](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/ea7e7b4b-7376-45e4-bd0c-a8ac7c206dc9)|
+|3.|Bit dispensing mechanism|![IMG_20231015_220043](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/7dde3a7f-359a-4cf2-a1e6-65a5dd0f4ed3)|![IMG_20231015_220150](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/5f892d88-c5d7-4703-887d-414ccce35fda)|![IMG_20231015_205635](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/75a7b6b4-634a-4b21-992e-8d5c7802d5f8)|
+|4.|Bit identification|![IMG_20231015_220942](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/a4a73a3f-8050-4a65-b574-f207ec8f8b42)|![IMG_20231015_220928](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/525488d7-46aa-4b0f-8032-53f572461c5f)|![IMG_20231015_222656](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/7855653b-3897-4d35-acc8-90cca5a85c7f)|![IMG_20231015_223449](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/1086f40f-0e05-41e1-8062-87adcb14e2b5)|
+## Activity 4-Selection of means for each concepts
+|Sub Functions|concept-1|concept-2|concept-3|concept-4|
+|-------------|---------|---------|---------|---------|
+|Buttons|Push button|Toggle button|Push button|Rotatory button|
+|Bit storage|Square column|Rectangular blocks|Horizontal rectangular rack|Bit shaped rack|
+|Bit dispensing mechanism|Spring|Belt or pulley|Transfer conveyor|Belt or Pulley|
+|Bit identification|Number|Shape|LED light|Colour|
 
 
 # Engineering Design 3
