@@ -63,11 +63,11 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 # Task 2- Write Pugh chart for the 4 alternative designs shown in figures
 |Design objective|weights|design 1|design 2|design 3|design 4|
 |----------------|-------|-----------|--------|--------|--------|
-|Safety|6|-|
-|Ease of use|9|+|
-|Efficiency|5|--|
-|Adaptability|3|-|
-|Cost|7|0|
+|Safety|6|-|+|-|datum|
+|Ease of use|9|+|++|+|datum|
+|Efficiency|5|--|-|+|datum|
+|Adaptability|3|-|+|-|datum|
+|Cost|7|0|+|0|datum|
 |Score(+)|
 |Score(-)|
 |Total|
