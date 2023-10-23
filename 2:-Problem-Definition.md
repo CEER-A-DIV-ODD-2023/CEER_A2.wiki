@@ -1,7 +1,4 @@
 # Engineering Design 1
-## Problem Definition
-Inefficient manual drill bit access and disorganized storage in workshops, causing time wastage, errors, and safety concerns. We are designing an automatic drill bit dispenser to efficiently organize and provide quick access to drill bits, enhancing productivity and safety.
-
 |Sl.No|Questions|Answers|Objectives|Functions|Constraits|
 |:---:|:--------:|:------:|:------:|:------:|:------:|
 |1    |What are the target audience for this drill bit dispenser?|Industrial Purposes.|*|
@@ -21,6 +18,8 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 |15   |How will the design organization and accessibility of drill bits, ultimately saving time during projects|Enhanced organization and quick access are highly valued.||*|
 |16   |What is the maximum capacity to hold the drill bits for dispensing?|5 drill bits of each size.|||*|
 |17   |How does the design address safety concerns and prevent any potential accidents or injuries?|Safety features are non negotiable for us.|*|
+## Problem Definition
+Inefficient manual drill bit access and disorganized storage in workshops, causing time wastage, errors, and safety concerns. We are designing an automatic drill bit dispenser to efficiently organize and provide quick access to drill bits, enhancing productivity and safety.
 
 
 
