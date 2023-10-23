@@ -74,22 +74,22 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 # Task 3- Justification for the scores given 
 |Design no|Objective|Score allocated|Justification for the score|
 |---------|---------|------------------------|-------------------------------|
-|1|Safety|6|
+|1|Safety|5|
+| |Ease of use|7|
+| |Efficiency|3|
+| |Adaptability|4|
+| |Cost|2|
+|2|Safety|6|
 | |Ease of use|9|
 | |Efficiency|5|
-| |Adaptability|3|
-| |Cost|7|
-|2|Safety|
-| |Ease of use|
-| |Efficiency|
-| |Adaptability|
-| |Cost|
-|3|Safety|
-| |Ease of use|
-| |Efficiency|
-| |Cost|
-|4|Safety|
-| |Ease of use|
-| |Efficiency|
-| |Adaptability|
-| |Cost|
+| |Adaptability|7|
+| |Cost|8|
+|3|Safety|5|
+| |Ease of use|7|
+| |Efficiency|4|
+| |Cost|2|
+|4|Safety|--|
+| |Ease of use|--|
+| |Efficiency|--|
+| |Adaptability|--|
+| |Cost|--|
