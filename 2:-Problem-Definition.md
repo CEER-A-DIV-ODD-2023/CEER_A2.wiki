@@ -97,8 +97,7 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 
 # Engineering Design 4
 ## Activity 2.1: Functional Clustering.
-
-
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185836/29ff81a4-5bb2-4f87-a3c8-095531058ad0)
 ## Activity 2.2: Subsystem List.
 |Sl.No|Subsystem|
 |:---:|:-------:|
