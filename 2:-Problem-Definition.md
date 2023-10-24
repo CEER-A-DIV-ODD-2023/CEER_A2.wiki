@@ -50,6 +50,7 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 ## Concept Selection
 ### Design 1(Neha)
 ![photo_2023-10-24_14-42-01](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/f3e543e0-ee9c-4ec7-8f61-363e7561882c)
+### Design 2 (Sudeep)
 ### Design 3 (Pruthviraj)
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/eaef0903-b289-4860-bc75-de5465dd8c27)
 ### Design 4 (Vinay)
