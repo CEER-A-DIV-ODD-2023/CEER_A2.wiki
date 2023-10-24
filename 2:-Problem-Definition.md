@@ -86,6 +86,7 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 |3|Safety|5|
 | |Ease of use|7|
 | |Efficiency|4|
+| |Adaptability|3|
 | |Cost|2|
 |4|Safety|--|--|
 | |Ease of use|--|--|
