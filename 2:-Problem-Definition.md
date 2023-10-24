@@ -106,3 +106,28 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 |2|
 |3|
 |4|
+
+##  Activity 3: Interaction Details
+|subsystem 1|subsystem 2|subsystem 3|subsystem 4|
+|-----------|-----------|-----------|-----------|
+|spatial    |
+|data       |
+|material   |
+
+|subsystem 2|subsystem 1|subsystem 3|subsystem 4|
+|-----------|-----------|-----------|-----------|
+|spatial    |
+|data       |
+|material   |
+
+|subsystem 3|subsystem 1|subsystem 2|subsystem 4|
+|-----------|-----------|-----------|-----------|
+|spatial    |
+|data       |
+|material   |
+
+|subsystem 4|subsystem 1|subsystem 2|subsystem 3|
+|-----------|-----------|-----------|-----------|
+|spatial    |
+|data       |
+|material   |
