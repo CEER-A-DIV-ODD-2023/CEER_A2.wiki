@@ -96,3 +96,12 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 
 # Engineering Design 4
 ## Activity 2.1: Functional Clustering.
+
+
+## Activity 2.2: Subsystem List.
+|Sl.No|Subsystem|
+|:---:|:-------:|
+|1|
+|2|
+|3|
+|4|
