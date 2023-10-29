@@ -70,7 +70,7 @@
 | |Portability|0|The machine is fixed at a place.|
 | |Use of standard parts|12|Machine is made up of standard equipments.|
 | |Cost|9|It is quite expensive than the datum model.|
-|4|Safety| |--|--|
+|4|Safety|--|--|
 | |Ease of use|--|--|
 | |Portability|--|--|
 | |Use of standard parts|--|--|
