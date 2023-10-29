@@ -17,4 +17,8 @@
 |Portability|0|
 |Use of standard parts|9|
 |Cost|7|
+## Task 2-Write Pugh chat for the 4 alternative design shown in figures 
+|Design|Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|------|----------|-------|----------|--------|--------|--------|
+
 
