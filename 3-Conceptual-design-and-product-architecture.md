@@ -1,4 +1,4 @@
-# ENGINEERING DESIGN 2
+# # ENGINEERING DESIGN 2
 |SI.NO|FUNCTION FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |-----|------------------------------|----------------------------------|
 |1.|Automatic Drill Bit Dispenser Machine |Capacity to hold drill bits|
@@ -65,9 +65,38 @@
 | |Portability|--|--|
 | |Use of standard parts|--|--|
 | |Cost|--|--|
+# ENGNEERING DESIGN 4
+## Activity 2.1: Subsystem list
+|SI.No|Subsystem|
+|-----|---------|
+|1|user interface
+|2|drill bit storage
+|3|dispensing mechanism
+|4|indication
 
+## Activity 2.2:Interaction Details 
+|use interface|drill bit storage|dispensing mechanism|indication|
+|-----------  |-----------------|--------------------|----------|
+|spatial      |
+|data         |                                          yes
+|material     |
 
+|drill bit storage|user interface|dispensing mechanism|indication|
+|-----------------|--------------|--------------------|----------|
+|spatial          |                      yes
+|data             |                                      yes
+|material         |
 
+|dispensing mechanism|user interface |drill bit storage|indication|
+|--------------------|---------------|-----------------|----------|
+|spatial             |                      yes
+|data                |
+|material            |
 
+|indication|user interface|drill bit storage|dispensing mechanism|
+|----------|--------------|-----------------|--------------------|
+|spatial   |
+|data      |     yes      |         yes
+|material  |
 
 
