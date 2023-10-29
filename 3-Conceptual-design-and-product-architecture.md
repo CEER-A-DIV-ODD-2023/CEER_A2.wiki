@@ -2,7 +2,7 @@
 ## FUNCTION TREE
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2f1a3134-db8c-43d9-9c95-70b23aa67c03)
 
-## FUNCTION CLISTERING
+## FUNCTION CLUSTERING
 
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/746f9cf3-db25-48ca-aa96-93e7e4a2325e)
 
