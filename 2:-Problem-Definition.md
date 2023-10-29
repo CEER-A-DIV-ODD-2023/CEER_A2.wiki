@@ -2,22 +2,18 @@
 |Sl.No|Questions|Answers|Objectives|Functions|Constraits|
 |:---:|:--------:|:------:|:------:|:------:|:------:|
 |1    |What are the target audience for this drill bit dispenser?|Industrial Purposes.|*|
-|2    |How might we design the for maximum space efficiency?|**2x2x2**.|||*|
-|3    |Any cost-effective design that will still maintain high-quality and for long-term use?|Cost-effectiveness is important, but quality can't be compromised.|*|
-|4    |How can we ensure the dispenser's design is user-friendly for quick access to drill bits?|User friendliness is the top priority.|*|
-|5    |What design elements ensure the dispenser is compatible with future bit acquisitions?|Adaptability for future acquisitions is a significant factor.|*|
+|2    |How might we design the dispensor for maximum space efficiency?|**2x2x2**.|||*|
+|3    |The machine should be Fixed or Portable?|Fixed|*|
+|4    |What is the maximum drill bit size in MM?|The maximum size in MM is 1-6 MM.|*|
+|5    |Should there be a specific button for dispensing specific drill bit size?|Yes,1mm- Green,2mm-Blue,3mm-Red,4mm-Yellow,etc.|*|
 |6    |What is the maximum drill size in MM?|The maximum size in MM is 1-6 MM.|||*|
-|7    |What maintenance requirements does the dispenser is compatible with future drill bit acquisitions?|Low maintenance is preferable to ensure continue usability.|*|
-|8    |Should there be a specific button for dispensing specific drill bit size?|Yes||*|
-|9    |Should there be any indication for restocking the storage of drill bits?|Yes there should be an indication system for it.||*|
-|10   |What customization options are available to tailor the dispenser to our specific drill bit collection?|Customization is the key to align with our workshop's requirements.|*|
-|11   |Can the dispenser design be easily integrated into our existing workshop setup without significant modifications?|Seamless integration is important to avoid disruptions.||*|
-|12   |What is the maximum budget of this dispenser?|Rs 3000|||*|
-|13   |What should be the maximum weight of the dispenser?| 10-15 kgs.|||*|
-|14   |What should be the maximum power consumed by the dispenser?|100-500W|||*|
-|15   |How will the design organization and accessibility of drill bits, ultimately saving time during projects|Enhanced organization and quick access are highly valued.||*|
-|16   |What is the maximum capacity to hold the drill bits for dispensing?|5 drill bits of each size.|||*|
-|17   |How does the design address safety concerns and prevent any potential accidents or injuries?|Safety features are non negotiable for us.|*|
+|7    |What should be the maximum weight for drill bit dispensor?|4-5 KGs.|*|
+|8    |What should be the maximum power consumed by the dispensor?|20-60W||*|
+|9    |What is the maximum capacity to hold the drill bits for dispensing?|10 drill bits of each different size|*|
+|10   |Should there be any specific way to refill the drill bits?.|Manually.||*|
+|11   |What mechanism should be implemented?|Magnetic Conveyer|*|
+|12   |What will be the material used to make the machine?|Acrylic Sheet.||*|
+|13   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|||*|
 ## Problem Definition
 Inefficient manual drill bit access and disorganized storage in workshops, causing time wastage, errors, and safety concerns. We are designing an automatic drill bit dispenser to efficiently organize and provide quick access to drill bits, enhancing productivity and safety.
 ## Concept Selection
