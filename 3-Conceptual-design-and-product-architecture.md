@@ -20,6 +20,52 @@
 |Drill Bit Storage|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2648d52b-0baa-4d3f-a339-dc01e84e3dd9)|||
 |Dispencing Mechanism|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/19d63c05-cdfe-4cad-b4fc-59db1cf5c0d6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/eb9c11e8-5310-4cba-aa26-a389ef1112b5)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/513b8f46-f2bc-43cd-8503-a0bf0ba004d6)|
 |Indication|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2a0ce175-e28b-43fc-95e4-3a30cce64df4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/78ecc110-cd5e-4f79-bcc5-9493f1bbd25f)|
+# ENGINEERING DESIGN 3
+## Task 1- Assign weights to the objectives
+|Objectives|Weights|
+|----------|-------|
+|Safety|6|
+|Ease of use|8|
+|Portability|0|
+|Use of standard parts|9|
+|Cost|7|
+## Task 2- Write Pugh chat for the 4 alternative design shown in figures
+|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|----------|--------|--------|--------|
+|Safety|6|+|+|+|datum|
+|Ease of use|8|+|+|-|datum|
+|Cost|7|-|+|+|datum|
+|Portability|0|0|0|datum|
+|Use of standard parts|9|+|++|+|datum|
+|Score (+)| |23|39|22|--|
+|Score (-)| |-7|0|-8|--|
+|Total |30|16|39|14|0|
+## Task 3- Justification for the score given
+|Design No|Objective|Score allocated|Justification for the score|
+|---------|---------|------------------------|-------------------------------|
+|1|Safety|12|
+| |Ease of use|16|
+| |Portability|0|
+| |Use of standard parts|9|
+| |Cost|7|
+|2|Safety|12|
+| |Ease of use|16|
+| |Portability|0|
+| |Use of standard parts|20|
+| |Cost|14|
+|3|Safety|12|
+| |Ease of use|8|
+| |Portability|0|
+| |Use of standard parts|12|
+| |Cost|9|
+|4|Safety|12|--|--|
+| |Ease of use|--|--|
+| |Portability|--|--|
+| |Use of standard parts|--|--|
+| |Cost|--|--|
+
+
+
 
 
 
