@@ -27,5 +27,28 @@
 |Score(+)| |23|39|22|--|
 |Score(-)| |-7|0|-8|--|
 |Total|30|16|39|14|0|
+## Task 3-Justification for the score given
+|Design No|Objective|Score allocated|Justification for the score|
+|---------|---------|------------------------|-------------------------------|
+|1|Safety|12|
+| |Ease of use|16|
+| |Portability|0|
+| |Use of standard parts|9|
+| |Cost|7|
+|2|Safety|12|
+| |Ease of use|16|
+| |Portability|0|
+| |Use of standard parts|20|
+| |Cost|14|
+|3|Safety|12|
+| |Ease of use|8|
+| |Portability|0|
+| |Use of standard parts|12|
+| |Cost|9|
+|4|Safety|--|--|
+| |Ease of use|--|--|
+| |Portability|--|--|
+| |Use of standard parts|--|--|
+| |Cost|--|--|
 
 
