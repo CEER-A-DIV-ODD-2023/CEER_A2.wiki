@@ -23,16 +23,13 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 
 
 
-# Engineering Design 2
-## Activity 1-Function from user and designer perspective 
-|Team A2 |Function from user perspective|Function from designer perspective|
+# BASIC SURVEY AND REQUIRMENTS  
+|SL NO |FUNCTION FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |--------|------------------------------|----------------------------------|
 |        |Automatic drill bit dispenser machine|Specific buttons for dispensing specific drill bit|
 |        |                              |Indication for restock|
 |        |                              |Easily integrated without significant modification|
 |        |                              |Organisation and Accessibility of drill bits|
-## Activity 3-Funntion tree
-![IMG_20231015_193649](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/00052525-285c-42bf-a48b-8aa1f5c76bee)
 ## Activity 4-Morphological chart 
 |Serial no|Sub function|mean-1|mean-2|mean-3|mean-4|
 |---------|------------|------|------|------|------|
