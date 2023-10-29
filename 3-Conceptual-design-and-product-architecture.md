@@ -21,12 +21,16 @@
 |Dispencing Mechanism|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/19d63c05-cdfe-4cad-b4fc-59db1cf5c0d6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/eb9c11e8-5310-4cba-aa26-a389ef1112b5)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/513b8f46-f2bc-43cd-8503-a0bf0ba004d6)|
 |Indication|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2a0ce175-e28b-43fc-95e4-3a30cce64df4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/78ecc110-cd5e-4f79-bcc5-9493f1bbd25f)|
 # Concept designs
+### Design 1(Neha)
 ![photo_2023-10-29_20-28-50](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/c7f43778-a816-4abf-ac99-4dba73aa57d8)
 
+### Design 2(Sudeep)
 ![photo_2023-10-29_20-29-00](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/037a4279-f157-44f9-8963-2b6f56a98727)
 
+### Design 3(Pruthviraj)
 ![photo_2023-10-29_20-29-06](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/0b8f4c1e-16d5-4436-a9b7-9a859abffa55)
 
+### Design 4(Vinay)
 ![photo_2023-10-29_20-47-45](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/71205758-c02a-480b-80d9-061bbd793d7d)
 
 
