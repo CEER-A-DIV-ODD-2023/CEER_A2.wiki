@@ -18,7 +18,14 @@
 |Use of standard parts|9|
 |Cost|7|
 ## Task 2-Write Pugh chat for the 4 alternative design shown in figures 
-|Design|Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
-|------|----------|-------|----------|--------|--------|--------|
+|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|----------|--------|--------|--------|
+|Safety|6|+|+|+|datum|
+|Ease of use|8|+|+|-|datum|
+|Cost|7|-|+|+|datum|
+|Use of standard parts|9|+|++|+|datum|
+|Score(+)| |23|39|22|--|
+|Score(-)| |-7|0|-8|--|
+|Total|30|16|39|14|0|
 
 
