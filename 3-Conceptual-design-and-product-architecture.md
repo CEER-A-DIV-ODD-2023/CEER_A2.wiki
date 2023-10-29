@@ -1,4 +1,10 @@
 # ENGINEERING DESIGN 2
+|SI.NO|FUNCTION FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
+|-----|------------------------------|----------------------------------|
+|1.|Automatic Drill Bit Dispenser Machine |Capacity to hold drill bits|
+|2.||Specific buttons for dispensing specific drill bits|
+|3.||Indication for restock|
+|4.||Has a switch to turn the machine on or off|
 ## FUNCTION TREE
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2f1a3134-db8c-43d9-9c95-70b23aa67c03)
 
