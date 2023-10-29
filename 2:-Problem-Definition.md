@@ -52,6 +52,11 @@ Design an automatic drill bit dispenser which is not portable, performs drill bi
 |4|Works on AC supply |
 |5|Has a switch to turn the machine on\off |
 
+
+## Problem Definition 1.2
+Design an automatic drill bit dispenser which is not portable, dispenses 1 drill bit at a time, has the capacity to store 10 drill bits of each different size and has the dimensions of 2*2*2 cubic feet. It has an emergency stop button so that if the user chooses wrong drill bit and wants to cancel the dispensing immediately. And it has a on/off switch to turn the machine on or off. It has stock indicator which displays the drill bits available in the machine. The machine should be made within a budget range of Rs 3000.
+
+
  
 
 
