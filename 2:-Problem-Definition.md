@@ -4,16 +4,16 @@
 |1    |What are the target audience for this drill bit dispenser?|Industrial Purposes.|*|
 |2    |How might we design the dispensor for maximum space efficiency?|**2x2x2**.|||*|
 |3    |The machine should be Fixed or Portable?|Fixed|*|
-|4    |What is the maximum drill bit size in MM?|The maximum size in MM is 1-6 MM.|*|
-|5    |Should there be a specific button for dispensing specific drill bit size?|Yes,1mm- Green,2mm-Blue,3mm-Red,4mm-Yellow,etc.|*|
+|4    |What is the maximum drill bit size in MM?|The maximum size in MM is 1-6 MM.|||*|
+|5    |Should there be a specific button for dispensing specific drill bit size?|Yes,1mm- Green,2mm-Blue,3mm-Red,4mm-Yellow,etc.||*|
 |6    |What is the maximum drill size in MM?|The maximum size in MM is 1-6 MM.|||*|
-|7    |What should be the maximum weight for drill bit dispensor?|4-5 KGs.|*|
-|8    |What should be the maximum power consumed by the dispensor?|20-60W||*|
-|9    |What is the maximum capacity to hold the drill bits for dispensing?|10 drill bits of each different size|*|
+|7    |What should be the maximum weight for drill bit dispensor?|4-5 KGs.|||*|
+|8    |What should be the maximum power consumed by the dispensor?|20-60W|||*|
+|9    |What is the maximum capacity to hold the drill bits for dispensing?|10 drill bits of each different size|||*|
 |10   |Should there be any specific way to refill the drill bits?.|Manually.||*|
 |11   |What mechanism should be implemented?|Magnetic Conveyer|*|
-|12   |What will be the material used to make the machine?|Acrylic Sheet.||*|
-|13   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|||*|
+|12   |What will be the material used to make the machine?|Acrylic Sheet.|*|
+|13   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|*|
 ## Problem Definition
 Inefficient manual drill bit access and disorganized storage in workshops, causing time wastage, errors, and safety concerns. We are designing an automatic drill bit dispenser to efficiently organize and provide quick access to drill bits, enhancing productivity and safety.
 ## Concept Selection
