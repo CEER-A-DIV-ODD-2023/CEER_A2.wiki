@@ -31,48 +31,7 @@ Inefficient manual drill bit access and disorganized storage in workshops, causi
 ### Design 4 (Vinay)
 ![photo_2023-10-24_14-42-13](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/748b3005-5798-4d06-8f61-2ddfb2c86c8c)
 
- 
-
-# Engineering Design 3
-
-
-# Task 2- Write Pugh chart for the 4 alternative designs shown in figures
-|Design objective|weights|design 1|design 2|design 3|design 4|
-|----------------|-------|-----------|--------|--------|--------|
-|Safety|6|-|+|-|datum|
-|Ease of use|9|+|++|+|datum|
-|Efficiency|5|--|-|+|datum|
-|Adaptability|3|-|+|-|datum|
-|Cost|7|0|+|0|datum|
-|Score(+)|-| | | |--|
-|Score(-)|-| | | |--|
-|Total|30| | | |0|
-# Task 3- Justification for the scores given 
-|Design no|Objective|Score allocated|Justification for the score|
-|---------|---------|------------------------|-------------------------------|
-|1|Safety|5|
-| |Ease of use|7|
-| |Efficiency|3|
-| |Adaptability|4|
-| |Cost|2|
-|2|Safety|6|
-| |Ease of use|9|
-| |Efficiency|5|
-| |Adaptability|7|
-| |Cost|8|
-|3|Safety|5|
-| |Ease of use|7|
-| |Efficiency|4|
-| |Adaptability|3|
-| |Cost|2|
-|4|Safety|--|--|
-| |Ease of use|--|--|
-| |Efficiency|--|--|
-| |Adaptability|--|--|
-| |Cost|--|--|
-
-
-# Engineering Design 4
+ # Engineering Design 4
 ## Activity 2.1: Functional Clustering.
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185836/29ff81a4-5bb2-4f87-a3c8-095531058ad0)
 ## Activity 2.2: Subsystem List.
