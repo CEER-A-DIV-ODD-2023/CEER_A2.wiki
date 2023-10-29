@@ -37,7 +37,7 @@
 |Safety|6|+|+|+|datum|
 |Ease of use|8|+|+|-|datum|
 |Cost|7|-|+|+|datum|
-|Portability|0|0|0|datum|
+|Portability|0|0|0|0|datum|
 |Use of standard parts|9|+|++|+|datum|
 |Score (+)| |23|39|22|--|
 |Score (-)| |-7|0|-8|--|
