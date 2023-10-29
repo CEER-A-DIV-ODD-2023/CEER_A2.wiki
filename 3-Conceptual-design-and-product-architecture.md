@@ -9,4 +9,12 @@
 
 
 # ENGINEERING DESIGN 3 
+## Task 1-Assign weights to the objectives
+|Objectives|Weights|
+|----------|-------|
+|Safety|6|
+|Ease of use|8|
+|Portability|0|
+|Use of standard parts|9|
+|Cost|7|
 
