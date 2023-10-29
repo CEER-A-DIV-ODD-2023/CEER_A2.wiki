@@ -36,13 +36,23 @@ Design an automatic drill bit dispenser which is not portable, performs drill bi
 |4|Mechanism: Magnetic Conveyer Belt|
 
 ## Identifying Constriants
-|Sl.No| Objectives |
+|Sl.No| Constraints|
 |:---:|:----------:|
 |1|Cost of machine should be less than 3000|
 |2|Dimensions are 2*2*2 cubic feet|
 |3|Machine's weight must not cross 5 KGs|
 |4|Capacity to hold 10 drill bits of each size|
 |5|Power consumption :20-60W|
+## Establish Functions
+|Sl.No| Functions|
+|:---:|:----------:|
+|1|Dispense 1 drill bit at a time|
+|2|Specific button for specific drill bit size|
+|3|Can be operated using buttons |
+|4|Works on AC supply |
+|5|Has a switch to turn the machine on\off |
+
+ 
 
 
 ### Design 1(Neha)
