@@ -1,4 +1,5 @@
 # Engineering Design 1
+### Need Statement: An industry in Udyambag, Belagavi has desired to have an Automatic Drill Bit Dispensing Machine. 
 |Sl.No|Questions|Answers|Objectives|Functions|Constraits|
 |:---:|:--------:|:------:|:------:|:------:|:------:|
 |1    |What are the target audience for this drill bit dispenser?|Industrial Purposes.|*|
@@ -14,9 +15,26 @@
 |11   |What mechanism should be implemented?|Magnetic Conveyer|*|
 |12   |What will be the material used to make the machine?|Acrylic Sheet.|*|
 |13   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|*|
-## Problem Definition
-Inefficient manual drill bit access and disorganized storage in workshops, causing time wastage, errors, and safety concerns. We are designing an automatic drill bit dispenser to efficiently organize and provide quick access to drill bits, enhancing productivity and safety.
-## Concept Selection
+## Problem Definition 1.1
+Design an automatic drill bit dispenser which is not portable, performs drill bit dispensing and has specific buttons to dispense specific drill bits and has a specific way to refill the drill bits. The size of the machine should not exceed 2*2*2 cubic ft. The machine should be made within a budget range of Rs 3000. Its weight should not go above 4-5 kgs. The power consumption lies within 20-60W.
+
+## Basic Survey And Requirements
+|Sl.No| Observation From Survey| Requirements|
+|:---:|:----------------------:|:-----------:|
+|1|Weight of the machine|Lightweight|
+|2|Maximum Drill Size|6MM|
+|3|Cost|Machine should be built within the budget|
+|4|Material to be used| Acrylic Sheets|
+
+## Identifying Client Objectives
+
+|Sl.No| Objectives |
+|:---:|:----------:|
+|1|It should be fixed at one place|
+|2|The machine has to be automatic|
+|3|Aesthetics|
+|4|Mechanism: Magnetic Conveyer Belt|
+
 ### Design 1(Neha)
 ![photo_2023-10-24_14-42-01](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/f3e543e0-ee9c-4ec7-8f61-363e7561882c)
 ### Design 2 (Sudeep)
