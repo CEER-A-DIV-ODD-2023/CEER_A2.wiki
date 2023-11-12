@@ -3,7 +3,7 @@
 |Sl.No|Questions|Answers|Objectives|Functions|Constraits|
 |:---:|:--------:|:------:|:------:|:------:|:------:|
 |1    |What are the target audience for this drill bit dispenser?|Industrial Purposes.|*|
-|2    |How might we design the dispensor for maximum space efficiency?|2x2x2.|||*|
+|2    |How might we design the dispensor for maximum space efficiency?|2x2x2 feet|||*|
 |3    |The machine should be Fixed or Portable?|Fixed|*|
 |4    |What is the maximum drill bit size in MM?|The maximum size in MM is 1-6 MM.|||*|
 |5    |Should there be a specific button for dispensing specific drill bit size?|Yes,1mm- Green,2mm-Blue,3mm-Red,4mm-Yellow,etc.||*|
