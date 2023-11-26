@@ -14,7 +14,7 @@ length=75cm, width=8cm, t=0.5cm
 **Force**=mass*FOS (factor of safety)
 =0.417*1.5=0.6255kgcm/s^2
 
-Therefore, `**torque**`=Force*r=0.6255*2=1.251kgcm^2/s^2
+Therefore,**torque**=Force*r=0.6255*2=1.251kgcm^2/s^2
 
 ## Motor selection-
 
