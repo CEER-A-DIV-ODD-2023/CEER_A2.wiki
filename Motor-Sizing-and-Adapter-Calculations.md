@@ -18,7 +18,7 @@ Therefore,**torque**=Force*r=0.6788*2=1.356kgcm^2/s^2
 
 ## Motor selection-
 
-DC Motor-9mm shaft,100rpm,
+DC Motor-6mm shaft,60 rpm,
 12v.
 
 
