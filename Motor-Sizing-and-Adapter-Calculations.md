@@ -3,7 +3,7 @@ length=45cm, width=13.5cm, t=0.1cm
 
 **volume**=l*w*t=60.75cm^3
 
-**mass**=volume*density(rubber)=337.5*0.00134=0.452kg
+**mass**=volume*density(Artificial leather)=337.5*0.00134=0.452kg
 
 **mass of one drill bit**=15g=0.015kg
 
