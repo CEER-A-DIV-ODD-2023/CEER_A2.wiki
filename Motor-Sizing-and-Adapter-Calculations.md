@@ -1,7 +1,7 @@
 # Conveyer Belt:
-length=75cm, width=9cm, t=0.5cm
+length=45cm, width=13.5cm, t=0.1cm
 
-**volume**=l*w*t=337.5cm^3
+**volume**=l*w*t=60.75cm^3
 
 **mass**=volume*density(rubber)=337.5*0.00134=0.452kg
 
