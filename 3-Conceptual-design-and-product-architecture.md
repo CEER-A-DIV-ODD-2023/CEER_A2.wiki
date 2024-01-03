@@ -15,16 +15,16 @@
 ## MORPHOLOGICAL CHART
 |FUNCTION|MEAN1|MEAN2|MEAN3|MEAN4|
 |--------|-----|-----|-----|-----|
-|User Interface|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/e8f452fa-492b-4bbf-958e-e2cc50462198)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/8e18ecaf-646d-42ea-8b44-0087514d257d)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/789a1bc7-8adf-4c13-b710-b5fbd0eaea36)|
+|User Interface|![github](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/d1a21efa-0e3b-49c3-be25-908cf15069f5)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/8e18ecaf-646d-42ea-8b44-0087514d257d)|![github (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/f9795bad-0340-4c2f-ae6e-dca893de2108)|![ir (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/69557e8d-2485-4eb0-ab4d-6417e238d9c1)|
 |Drill Bit Storage|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2648d52b-0baa-4d3f-a339-dc01e84e3dd9)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/bdcf74e6-a9a0-411c-8502-f016924a8edd)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/490f9ecb-1374-4190-8937-6dea4d8c729a)||
 |Dispencing Mechanism|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/19d63c05-cdfe-4cad-b4fc-59db1cf5c0d6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/eb9c11e8-5310-4cba-aa26-a389ef1112b5)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/513b8f46-f2bc-43cd-8503-a0bf0ba004d6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/917e4432-ed31-40db-80dd-857a3cb28f7c)|
-|Indication|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2a0ce175-e28b-43fc-95e4-3a30cce64df4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/51c0324f-ca71-433c-a519-7d387682f524)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/463f24b0-138b-44b3-b05c-9d8984ff4259)|
+|Indication|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2a0ce175-e28b-43fc-95e4-3a30cce64df4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/51c0324f-ca71-433c-a519-7d387682f524)||
 # Concept designs
 ### Design 1(Neha)
 ![photo_2023-10-29_20-28-50](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/c7f43778-a816-4abf-ac99-4dba73aa57d8)
 
 ### Design 2(Sudeep)
-![photo_2023-10-29_20-29-00](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/037a4279-f157-44f9-8963-2b6f56a98727)
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/db0019f8-44c6-433f-a9e7-9d417f88dcd7)
 
 ### Design 3(Pruthviraj)
 ![photo_2023-10-29_20-29-06](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/0b8f4c1e-16d5-4436-a9b7-9a859abffa55)
