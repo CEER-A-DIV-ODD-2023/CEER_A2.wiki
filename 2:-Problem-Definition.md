@@ -7,14 +7,13 @@
 |3    |The machine should be Fixed or Portable?|Fixed|*|
 |4    |What is the maximum drill bit size in MM?|The maximum size in MM is 1-6 MM.|||*|
 |5    |Should there be a specific button for dispensing specific drill bit size?|Yes,1mm- Green,2mm-Blue,3mm-Red,4mm-Yellow,etc.||*|
-|6    |What is the maximum drill size in MM?|The maximum size in MM is 1-6 MM.|||*|
-|7    |What should be the maximum weight for drill bit dispensor?|4-5 KGs.|||*|
-|8    |What should be the maximum power consumed by the dispensor?|20-60W|||*|
-|9    |What is the maximum capacity to hold the drill bits for dispensing?|10 drill bits of each different size|||*|
-|10   |Should there be any specific way to refill the drill bits?.|Manually.||*|
-|11   |What is the maximum budget?|3000|||*|
-|12   |What will be the material used to make the machine?|Acrylic Sheet.|*|
-|13   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|*|
+|6   |What should be the maximum weight for drill bit dispensor?|4-5 KGs.|||*|
+|7    |What should be the maximum power consumed by the dispensor?|20-60W|||*|
+|8    |What is the maximum capacity to hold the drill bits for dispensing?|10 drill bits of each different size|||*|
+|9   |Should there be any specific way to refill the drill bits?.|Manually.||*|
+|10   |What is the maximum budget?|3000|||*|
+|11   |What will be the material used to make the machine?|Acrylic Sheet.|*|
+|12   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|*|
 ## Problem Definition 1.1
 Design an automatic drill bit dispenser which is not portable, performs drill bit dispensing and has specific buttons to dispense specific drill bits and has a specific way to refill the drill bits. The size of the machine should not exceed 2x2x2 cubic ft. The machine should be made within a budget range of Rs 3000. Its weight should not go above 4-5 kgs. The power consumption lies within 20-60W.
 
