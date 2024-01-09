@@ -3,7 +3,6 @@
 |-----|------------------------------|----------------------------------|
 |1.|Automatic Drill Bit Dispenser Machine |Capacity to hold drill bits|
 | ||Specific buttons for dispensing specific drill bits|
-| ||Indication for restock|
 | ||Has a switch to turn the machine on or off|
 ## FUNCTION TREE
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2f1a3134-db8c-43d9-9c95-70b23aa67c03)
@@ -18,7 +17,6 @@
 |User Interface|![github](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/d1a21efa-0e3b-49c3-be25-908cf15069f5)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/8e18ecaf-646d-42ea-8b44-0087514d257d)|![github (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/f9795bad-0340-4c2f-ae6e-dca893de2108)|![ir (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/69557e8d-2485-4eb0-ab4d-6417e238d9c1)|
 |Drill Bit Storage|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2648d52b-0baa-4d3f-a339-dc01e84e3dd9)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/bdcf74e6-a9a0-411c-8502-f016924a8edd)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/490f9ecb-1374-4190-8937-6dea4d8c729a)||
 |Dispencing Mechanism|![4bar (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2c4a266f-4081-4a22-abcb-f36456ce2faa)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/eb9c11e8-5310-4cba-aa26-a389ef1112b5)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/513b8f46-f2bc-43cd-8503-a0bf0ba004d6)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/917e4432-ed31-40db-80dd-857a3cb28f7c)|
-|Indication|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/2a0ce175-e28b-43fc-95e4-3a30cce64df4)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185823/51c0324f-ca71-433c-a519-7d387682f524)||
 # Concept designs
 ### Design 1(Neha)
 ![photo_2023-10-29_20-28-50](https://github.com/CEER-A-DIV-ODD-2023/CEER_A2/assets/146185499/c7f43778-a816-4abf-ac99-4dba73aa57d8)
@@ -86,7 +84,6 @@
 |1|user interface
 |2|drill bit storage
 |3|dispensing mechanism
-|4|indication
 
 ## Activity 2.2:Interaction Details 
 |use interface|drill bit storage|dispensing mechanism|indication|
