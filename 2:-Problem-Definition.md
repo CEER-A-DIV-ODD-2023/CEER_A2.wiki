@@ -3,7 +3,7 @@
 |Sl.No|Questions|Answers|Objectives|Functions|Constraits|
 |:---:|:--------:|:------:|:------:|:------:|:------:|
 |1    |What are the target audience for this drill bit dispenser?|Industrial Purposes.|*|
-|2    |How might we design the dispensor for maximum space efficiency?|2x2x2 feet|||*|
+|2    |How might we design the dispensor for maximum space efficiency?|1x1x1 feet|||*|
 |3    |The machine should be Fixed or Portable?|Fixed|*|
 |4    |What is the maximum drill bit size in MM?|The maximum size in MM is 1-6 MM.|||*|
 |5    |Should there be a specific button for dispensing specific drill bit size?|Yes,1mm- Green,2mm-Blue,3mm-Red,4mm-Yellow,etc.||*|
@@ -36,7 +36,7 @@ Design an automatic drill bit dispenser which is not portable, performs drill bi
 |Sl.No| Constraints|
 |:---:|:----------:|
 |1|Cost of machine should be less than 3000|
-|2|Dimensions are 2x2x2 cubic feet|
+|2|Dimensions are 1x1x1 cubic feet|
 |3|Machine's weight must not cross 5 KGs|
 |4|Capacity to hold 10 drill bits of each size|
 |5|Power consumption :20-60W|
@@ -46,7 +46,6 @@ Design an automatic drill bit dispenser which is not portable, performs drill bi
 |1|Dispense 1 drill bit at a time|
 |2|Specific button for specific drill bit size|
 |3|Can be operated using buttons |
-|4|Has a switch to turn the machine on\off |
 
 
 ## Problem Definition 1.2
