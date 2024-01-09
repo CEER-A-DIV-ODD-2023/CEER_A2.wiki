@@ -15,7 +15,7 @@
 |11   |What will be the material used to make the machine?|Acrylic Sheet.|*|
 |12   |What will be the mode of power supply that will be used to supply power to this machine?| Alternating Current.|*|
 ## Problem Definition 1.1
-Design an automatic drill bit dispenser which is not portable, performs drill bit dispensing and has specific buttons to dispense specific drill bits and has a specific way to refill the drill bits. The size of the machine should not exceed 2x2x2 cubic ft. The machine should be made within a budget range of Rs 3000. Its weight should not go above 4-5 kgs. The power consumption lies within 20-60W.
+Design an automatic drill bit dispenser which is not portable, performs drill bit dispensing and has specific buttons to dispense specific drill bits and has a specific way to refill the drill bits. The size of the machine should not exceed 1x1x1 cubic ft. The machine should be made within a budget range of Rs 3000. Its weight should not go above 4-5 kgs. The power consumption lies within 20-60W.
 
 ## Basic Survey And Requirements
 |Sl.No| Observation From Survey| Requirements|
@@ -49,5 +49,5 @@ Design an automatic drill bit dispenser which is not portable, performs drill bi
 
 
 ## Problem Definition 1.2
-Design an automatic drill bit dispenser which is not portable, dispenses 1 drill bit at a time, has the capacity to store 10 drill bits of each different size and has the dimensions of 2x2x2 cubic feet. It has an emergency stop button so that if the user chooses wrong drill bit and wants to cancel the dispensing immediately. And it has a on/off switch to turn the machine on or off. It has stock indicator which displays the drill bits available in the machine. The machine should be made within a budget range of Rs 3000.
+Design an automatic drill bit dispenser which is not portable, dispenses 1 drill bit at a time, has the capacity to store 10 drill bits of each different size and has the dimensions of 1x1x1 cubic feet. It has an emergency stop button so that if the user chooses wrong drill bit and wants to cancel the dispensing immediately. And it has a on/off switch to turn the machine on or off. It has stock indicator which displays the drill bits available in the machine. The machine should be made within a budget range of Rs 3000.
 
